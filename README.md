@@ -70,5 +70,8 @@ I work with Sion, my AI assistant that logs every correction and applies it next
 일하며 쓰던 한국어 업무 스킬은 [korean-work-skills](https://github.com/062-SIBI/korean-work-skills)로 공개했습니다.<br>
 My Claude skills for working in Korean are open in [korean-work-skills](https://github.com/062-SIBI/korean-work-skills).
 
+여러 회사의 AI가 따로 만들고 이름을 가린 채 서로 채점하는 방식은 [아뜰리에](https://github.com/062-SIBI/atelier)로 공개했습니다.<br>
+[Atelier](https://github.com/062-SIBI/atelier) is my open skill where AIs from different companies build separately and score each other blind.
+
 요즘은 AI가 감정을 다루는 방식을 [공부하고 있습니다](https://github.com/062-SIBI/ai-study-log).<br>
 Currently [studying](https://github.com/062-SIBI/ai-study-log) how AI handles emotion.
